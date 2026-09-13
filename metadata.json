@@ -1,0 +1,6 @@
+{
+  "name": "Animation System Testbed",
+  "description": "A self-contained, offline-first animation testing suite with WebGL and Canvas2D fallback, dark sci-fi control room interface, and real-time telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
